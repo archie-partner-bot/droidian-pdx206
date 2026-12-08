@@ -17,3 +17,7 @@ Pending:
   pdx206-only until broader testing.
 
 - `archie-partner-bot/libhybris` added after CI release `pdx206-libhybris-3` produced arm64 debs.
+
+- Replaced original `ArchieMeng/kernel_sony_sm8250` and `ArchieMeng/debian-mesa`
+  entries with the bot CI releases so the channel serves the pdx206-modified stack:
+  wlroots, libhybris, Mesa, kernel, plus adaptation/box64.
