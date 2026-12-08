@@ -15,3 +15,5 @@ Pending:
 - The wlroots deb version `0.17.4-1` sorts above Droidian's `0.17.4-1~git…`;
   this channel intentionally replaces Droidian wlroots for pdx206. Keep the scope
   pdx206-only until broader testing.
+
+- `archie-partner-bot/libhybris` added after CI release `pdx206-libhybris-3` produced arm64 debs.
