@@ -27,6 +27,8 @@ curl -fsSL https://archie-partner-bot.github.io/droidian-pdx206/gpg.key \
   -o /usr/share/keyrings/droidian-pdx206.gpg
 echo 'deb [signed-by=/usr/share/keyrings/droidian-pdx206.gpg] https://archie-partner-bot.github.io/droidian-pdx206/ trixie main' \
   > /etc/apt/sources.list.d/droidian-pdx206.list
+echo 'Package: *\nPin: origin archie-partner-bot.github.io\nPin-Priority: 1100' \
+  > /etc/apt/preferences.d/droidian-pdx206
 apt update
 ```
 
