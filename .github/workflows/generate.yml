@@ -58,11 +58,6 @@ jobs:
           import-from-repo-url: "https://archiemeng.github.io/custom-debs"
 
 
-      - name: Publish public signing key
-        if: ${{ steps.create-apt-repo.outputs.keyring != '' }}
-        run: |
-          cp "${{ steps.create-apt-repo.outputs.keyring }}" "${{ steps.create-apt-repo.outputs.dir }}/keyring.gpg"
-
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
